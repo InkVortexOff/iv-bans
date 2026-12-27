@@ -1,0 +1,9 @@
+# IV-Bans configuration
+
+# Command template executed for each IP in the range.
+# {ip} is replaced with the current IP address.
+# Keep the leading slash.
+ban-command: "/ban {ip} f"
+
+# Delay between bans in milliseconds.
+delay-ms: 1000

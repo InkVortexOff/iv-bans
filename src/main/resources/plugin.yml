@@ -1,0 +1,23 @@
+name: IV-Bans
+version: 1.0.0
+main: ru.ivbans.IVBansPlugin
+api-version: "1.20"
+author: InkVortexOff
+description: Range IP ban plugin
+
+commands:
+  ivban:
+    description: Ban a range of IP addresses with a delay between bans
+    usage: /ivban <startIP> <endIP> <delayMs>
+    permission: ivbans.admin
+    permission-message: You do not have permission to use this command.
+  ivcancel:
+    description: Cancel a running range ban
+    usage: /ivcancel
+    permission: ivbans.admin
+    permission-message: You do not have permission to use this command.
+
+permissions:
+  ivbans.admin:
+    description: Allows use of all IV-Bans commands
+    default: op
